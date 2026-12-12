@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+*.log
+.env
+.env.*
+!.env.example
+
+# Installer binaries. ~150 MB each; ship them via the deploy step or an
+# external host rather than through git history. See public/downloads/README.md
+public/downloads/*.exe
+public/downloads/*.dmg
+public/downloads/*.AppImage
